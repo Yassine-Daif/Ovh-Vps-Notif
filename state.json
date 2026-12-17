@@ -1,5 +1,5 @@
 {
-  "changed_at": "2026-12-16T02:34:05+00:00",
+  "changed_at": "2026-12-17T08:08:38+00:00",
   "availability": {
     "vps-2027-model1|DE": false,
     "vps-2027-model1|EU-SOUTH-MIL": false,
@@ -12,7 +12,7 @@
     "vps-2027-model2|EU-SOUTH-MIL": false,
     "vps-2027-model2|EU-WEST-RBX": false,
     "vps-2027-model2|GRA": false,
-    "vps-2027-model2|SBG": false,
+    "vps-2027-model2|SBG": true,
     "vps-2027-model2|UK": false,
     "vps-2027-model2|WAW": false
   }
